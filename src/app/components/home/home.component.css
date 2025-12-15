@@ -1,0 +1,67 @@
+/* ----------------- Hero Section ----------------- */
+.hero {
+  background: url('/assets/images/Grand-Egyptian-Museum-Unveils-New-King-Tutankhamun-Exhibition-in-2025.webp') center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+.hero-text h1 { font-size: 3rem; font-weight: bold; }
+.hero-text p  { font-size: 1.5rem; margin-top: 1rem; }
+
+/* ----------------- Buttons ----------------- */
+.btn-golden {
+  background-color: #e6c50e;
+  color: #1b1b2f;
+  font-weight: bold;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-golden:hover {
+  background-color: #e6c200;
+  transform: scale(1.05);
+}
+
+/* ----------------- Cards ----------------- */
+.card { border-radius: 10px; overflow: hidden; }
+.card img { object-fit: cover; }
+.card-title { font-weight: bold; }
+.card-text { font-size: 0.95rem; color: #555; }
+
+.exhibit-card, .events .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.exhibit-card:hover, .events .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+.exhibit-card .badge { font-weight: bold; padding: 0.5rem 0.75rem; font-size: 0.8rem; }
+
+/* Specific heights */
+.card-img-top { height: 220px; }
+.events .card img { height: 180px; }
+
+/* ----------------- Stats Section ----------------- */
+.stats h3 { font-size: 2.5rem; font-weight: bold; }
+.stats p { font-size: 1rem; margin-top: 0.5rem; }
+
+/* ----------------- Newsletter ----------------- */
+.newsletter input.form-control {
+  border-radius: 50px 0 0 50px;
+  padding: 0.6rem 1rem;
+}
+
+.newsletter button { border-radius: 0 50px 50px 0; }
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 768px) {
+  .hero-text h1 { font-size: 2rem; }
+  .hero-text p  { font-size: 1.2rem; }
+  .newsletter input.form-control { width: 70%; }
+}

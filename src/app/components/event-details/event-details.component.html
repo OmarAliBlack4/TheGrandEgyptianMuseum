@@ -1,0 +1,30 @@
+<section class="container my-5" *ngIf="event">
+
+  <div class="row align-items-center">
+    <div class="col-md-6">
+      <img [src]="event.image"
+           class="img-fluid rounded shadow"
+           alt="{{event.title}}">
+    </div>
+
+    <div class="col-md-6">
+      <h2>{{ event.title }}</h2>
+
+      <p class="event-info mt-2">
+        📅 {{ event.date }} <br>
+        📍 {{ event.location }}
+      </p>
+
+      <p class="mt-3">{{ event.details }}</p>
+
+      <a routerLink="/events" class="btn btn-golden mt-3">
+        ← Back to Events
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<section *ngIf="!event" class="text-center my-5">
+  <h3>Event not found</h3>
+</section>

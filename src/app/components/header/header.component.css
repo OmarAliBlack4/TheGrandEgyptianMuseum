@@ -1,0 +1,37 @@
+/* Navbar background & font */
+.navbar {
+  background: linear-gradient(90deg, #1b1b2f, #3a3a5f);
+  padding: 0.8rem 2rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: #fff;
+  font-weight: 500;
+  margin-right: 1rem;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffd700;
+  transform: scale(1.1);
+}
+
+/* Brand */
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffd700 !important;
+  letter-spacing: 1px;
+}
+
+/* Hamburger menu */
+.navbar-toggler {
+  border-color: #ffd700;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='gold' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}

@@ -1,0 +1,13 @@
+h2 {
+  font-weight: bold;
+  color: #1b1b2f;
+}
+
+img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.badge {
+  font-size: 0.9rem;
+}

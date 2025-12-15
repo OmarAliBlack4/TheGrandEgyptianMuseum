@@ -1,0 +1,14 @@
+h2 {
+  font-weight: bold;
+  color: #1b1b2f;
+}
+
+.event-info {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+img {
+  max-height: 400px;
+  object-fit: cover;
+}

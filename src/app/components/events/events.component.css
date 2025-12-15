@@ -1,0 +1,25 @@
+.events h2 {
+  font-weight: bold;
+  color: #1b1b2f;
+}
+
+.event-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.event-info {
+  font-size: 0.9rem;
+  color: #555;
+}

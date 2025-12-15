@@ -1,0 +1,86 @@
+<!-- Hero Section -->
+<section class="hero text-center text-white d-flex align-items-center justify-content-center">
+  <div class="hero-text">
+    <h1>Welcome to the Egyptian Museum</h1>
+    <p>Discover the wonders of ancient Egypt</p>
+    <a routerLink="/tickets" class="btn btn-golden btn-lg mt-3">Book Tickets</a>
+  </div>
+</section>
+
+<!-- Exhibits Section -->
+<section class="exhibits container my-5">
+  <h2 class="text-center mb-4">Featured Exhibits</h2>
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let exhibit of exhibits">
+      <div class="card h-100 shadow-sm exhibit-card">
+        <div class="position-relative">
+          <img [src]="exhibit.image" class="card-img-top" alt="{{exhibit.name}}">
+          <span *ngIf="exhibit.isSpecial" class="badge bg-warning text-dark position-absolute top-0 start-0 m-2">Special</span>
+        </div>
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">{{exhibit.name}}</h5>
+          <p class="card-text">{{exhibit.description}}</p>
+          <a routerLink="/exhibits/{{exhibit.id}}" class="btn btn-golden mt-auto">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="events py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Upcoming Events</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3" *ngFor="let event of events">
+        <div class="card shadow-sm h-100">
+          <img [src]="event.image" class="card-img-top" alt="{{event.title}}">
+          <div class="card-body">
+            <h5 class="card-title">{{event.title}}</h5>
+            <p class="card-text">{{event.date | date}}</p>
+            <a routerLink="/events/{{event.id}}" class="btn btn-golden btn-sm">View Event</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats bg-dark text-white py-5">
+  <div class="container text-center">
+    <div class="row">
+      <div class="col-md-3">
+        <h3>100+</h3>
+        <p>Exhibits</p>
+      </div>
+      <div class="col-md-3">
+        <h3>50+</h3>
+        <p>Years of History</p>
+      </div>
+      <div class="col-md-3">
+        <h3>500k</h3>
+        <p>Visitors/year</p>
+      </div>
+      <div class="col-md-3">
+        <h3>10</h3>
+        <p>Special Exhibitions</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="newsletter py-5 text-center">
+  <h2>Subscribe to Our Newsletter</h2>
+  <p>Get updates on the latest exhibitions and events</p>
+  <div class="d-flex justify-content-center mt-3">
+    <input type="email" class="form-control w-50" placeholder="Enter your email">
+    <button class="btn btn-golden ms-2">Subscribe</button>
+  </div>
+</section>
+
+
+
+

@@ -1,0 +1,28 @@
+.dash {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 200px;
+  background: #1b1b2f;
+  color: white;
+  padding: 1rem;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin: 1rem 0;
+}
+
+.sidebar a:hover {
+  color: #ffd700;
+}
+
+.content {
+  flex: 1;
+  padding: 2rem;
+  background: #f4f6f9;
+}

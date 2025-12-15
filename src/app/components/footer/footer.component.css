@@ -1,0 +1,24 @@
+footer {
+  background: linear-gradient(90deg, #1b1b2f, #3a3a5f);
+  color: #fff;
+  padding: 2rem 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+footer p {
+  margin: 0.3rem 0;
+}
+
+footer .social-links a {
+  color: #ffd700;
+  font-weight: bold;
+  margin: 0 0.5rem;
+  text-decoration: none;
+  transition: transform 0.3s;
+}
+
+footer .social-links a:hover {
+  transform: scale(1.2);
+  text-decoration: underline;
+}
